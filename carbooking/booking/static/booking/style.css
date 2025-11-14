@@ -1,0 +1,237 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    max-width: 1200px;
+   width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+h2{
+   font-size: 2.5rem;
+  margin-bottom: 10px;
+  text-align: center;
+  padding: 20px;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+
+nav .logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ff6b00;
+}
+
+nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color:rgba(4, 11, 78, 0.911);;
+  font-weight: bold;
+}
+.hero {
+  background: url('./image/car_2.jpg') center/cover no-repeat;
+    background-color:rgba(4, 11, 78, 0.712);
+    background-blend-mode: multiply;
+  color: white;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.btn {
+  background-color: #ff6b00;
+  color: white;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #e55a00;
+}
+cars-section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.car-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.car-card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  width: 300px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.car-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.car-card h3 {
+  margin: 10px 0;
+}
+
+.car-card span {
+  font-weight: bold;
+  color: #ff6b00;
+}
+#about h2{
+margin-top:20px;}
+.about-section {
+  padding: 60px 20px;
+}
+
+.about_all {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  align-items: center;
+  justify-content: center;
+background:#fff3e0;
+border-bottom:5px ridge rgba(18, 6, 104, 0.986); 
+border-top:5px ridge rgba(18, 6, 104, 0.986); 
+  border-radius: 40px;
+  padding: 30px;
+  box-shadow: 0 4px 12px  #a34603e5;;
+}
+
+.my_shop_all {
+  flex: 1 1 300px;
+  min-width: 280px;
+}
+
+.my_shop_all p {
+  font-size: 16px;
+  line-height: 1.6;
+  color:rgba(18, 6, 104, 0.986);
+}
+
+.founder_name {
+  flex: 1 1 250px;
+  text-align: center;
+}
+
+.founder_name img {
+  width: 100%;
+  max-width: 300px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(12, 3, 48, 0.527);
+}
+.offer {
+  background: url('./image/bac.jpg') center/cover no-repeat;
+  background-color:rgba(4, 11, 78, 0.712);
+    background-blend-mode: multiply;
+  color: white;
+ 
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.offer h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.offer p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+
+.booking-section {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #fff3e0;
+}
+
+.booking-section form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+  margin: auto;
+}
+
+.booking-section input, .booking-section select {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.footer {
+  background-color:rgba(4, 11, 78, 0.712);
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .car-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .navbar {
+    flex-direction: column;
+  }
+
+  .nav-links {
+    flex-direction: column;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+}
+.zero{
+
+      position: relative;
+      width: 100%;
+      height: auto;
+      overflow: hidden;
+      line-height: 0;
+ 
+}
+.zero svg {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+      
